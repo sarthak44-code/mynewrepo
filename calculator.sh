@@ -2,5 +2,10 @@
 
 #Addition Function
 
-x = 1+2
+x = a+b
+
+#Subtraction Function
+
+x = a-b
+
 
